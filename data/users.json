@@ -1,0 +1,50 @@
+[
+    {
+        "id": "U001",
+        "name": "Admin",
+        "username": "admin",
+        "password": "$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llCj4tYxq2QxX2h8fFq2"
+    },
+    {
+        "id": "U002",
+        "name": "suma",
+        "username": "suma hm",
+        "password": "$2y$10$XtYIeb83KNissA\/6vjVN\/umYGLAFT\/eD7zz0YCMGj7rnNDq4lR1q6"
+    },
+    {
+        "id": "U003",
+        "name": "Geetha",
+        "username": "M",
+        "password": "$2y$10$BdwbpUvxKxsE8ZLSK3KM0e7HRJFX5E0\/6RBrBdS.gsm.KA\/BneGai"
+    },
+    {
+        "id": "U004",
+        "name": "Geetha",
+        "username": "geetha123",
+        "password": "$2y$10$nQqCvqMyi1TDRJ7R03ZR0.Gvn5nInA8PRYPF3wndtPSN4exb4qJ8e"
+    },
+    {
+        "id": "U005",
+        "name": "Tulsi",
+        "username": "tulasi",
+        "password": "$2y$10$k4LAVmvw\/llBlSx1CgAt0uuwjtT2hgRbzKO0fY8QjIDLcB5.S8dOi"
+    },
+    {
+        "id": "U006",
+        "name": "Anu",
+        "username": "Anu",
+        "password": "$2y$10$WOE4gRFDd5qLgW9UvF9W0O\/xeHL9rYnVW0u0moM3hKiWQsOsguHFu"
+    },
+    {
+        "id": "U007",
+        "name": "Chandu",
+        "username": "Chandu",
+        "password": "$2y$10$wRD4MYWrslmUu1pbwdZsf.UVdJUe1DOoxTkP\/R0PLhHAXe6N0ZWCu"
+    },
+    {
+        "id": "U008",
+        "name": "Manya",
+        "username": "Manya123",
+        "password": "$2y$10$fw0Nasrffm1hppHtpw27juaY2mFZ5hj5UTx1rxiufC307IYaG2.FS"
+    }
+]

@@ -1,0 +1,74 @@
+[
+    {
+        "id": "P001",
+        "name": "Rose",
+        "type": "Flower",
+        "water": "Daily",
+        "sunlight": "Full Sun",
+        "image": "images\/Rose.jpg"
+    },
+    {
+        "id": "P002",
+        "name": "Aloe Vera",
+        "type": "Medicinal",
+        "water": "2 Times a Week",
+        "sunlight": "Partial Sun",
+        "image": "images\/Aloevera.webp"
+    },
+    {
+        "id": "P003",
+        "name": "Money Plant",
+        "type": "Indoor",
+        "water": "2 Times a Week",
+        "sunlight": "Low Light",
+        "image": "images\/Moneyplant.jpg"
+    },
+    {
+        "id": "P004",
+        "name": "Tulsi",
+        "type": "Herb",
+        "water": "1-2Days",
+        "sunlight": "4-6 Hours",
+        "image": "images\/Tulsi.jpg"
+    },
+    {
+        "id": "P005",
+        "name": "Jasmine",
+        "type": "Flowering plant",
+        "water": "2-3 DAYS",
+        "sunlight": "6-8 HOURS",
+        "image": "images\/Jasmine.jpg"
+    },
+    {
+        "id": "P006",
+        "name": "Sunflower",
+        "type": "Flowering plant",
+        "water": "1-2Days",
+        "sunlight": "6-8 HOURS",
+        "image": "images\/Sunflower.avif"
+    },
+    {
+        "id": "P007",
+        "name": "Curryleaf",
+        "type": "Herb\/Tree",
+        "water": "2-3 DAYS",
+        "sunlight": "6-8 HOURS",
+        "image": "images\/Curryleaf.avif"
+    },
+    {
+        "id": "P008",
+        "name": "Lemonplant",
+        "type": "Fruitplant",
+        "water": "2-3 DAYS",
+        "sunlight": "6-8 HOURS",
+        "image": "images\/Lemon.jpg"
+    },
+    {
+        "id": "P009",
+        "name": "Hibiscus",
+        "type": "Flowering plant",
+        "water": "1-2Days",
+        "sunlight": "6-8 HOURS",
+        "image": "images\/Hibiscus.jpg"
+    }
+]
